@@ -1,7 +1,7 @@
 class Quire < Formula
   desc "Command-line interface to the Quire API"
   homepage "https://github.com/quire-io/quire-cli"
-  version "1.1.8"
+  version "1.1.9"
   license "ISC"
 
   livecheck do
@@ -11,23 +11,23 @@ class Quire < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/quire-io/quire-cli/releases/download/v1.1.8/quire-darwin-arm64"
-      sha256 "1f06da370492e82e272920cedafe79c91ec0da3d6e6ac747523b923d8e48c9c1"
+      url "https://github.com/quire-io/quire-cli/releases/download/v1.1.9/quire-darwin-arm64"
+      sha256 "ac18510807d45d9e94f4b1b362ad20b0021c4253ab4fe4b040782fcd249caf2b"
     end
     on_intel do
-      url "https://github.com/quire-io/quire-cli/releases/download/v1.1.8/quire-darwin-x64"
-      sha256 "56bc70b2ba95ba6a0a8e8423e5f576bf3b0879b98879a74ae96cb57b95da942a"
+      url "https://github.com/quire-io/quire-cli/releases/download/v1.1.9/quire-darwin-x64"
+      sha256 "dfae6ff3da20dd0aff1bba8fb428891ab4061eb54261800e808520e83630cc77"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/quire-io/quire-cli/releases/download/v1.1.8/quire-linux-arm64"
-      sha256 "3136b4e1c8a06ea5d12a03b41ca21406fd3636ff40a059294f54be34a5a9a3c5"
+      url "https://github.com/quire-io/quire-cli/releases/download/v1.1.9/quire-linux-arm64"
+      sha256 "67288dc8222de7c5ae60acac849f149d30f36b21569dab24567cb92ae51f5d3e"
     end
     on_intel do
-      url "https://github.com/quire-io/quire-cli/releases/download/v1.1.8/quire-linux-x64"
-      sha256 "c6e266f9e40e68feb12f919611419bd20de077842f770705756552f1aa8f2351"
+      url "https://github.com/quire-io/quire-cli/releases/download/v1.1.9/quire-linux-x64"
+      sha256 "dfc40a8141c7c1035e4bc30f612428c0a2ec4559aa8ba45ea190d99422a55298"
     end
   end
 
